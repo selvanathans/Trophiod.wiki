@@ -1,1 +1,1 @@
-PHP Framework to manage people's directory.
+PHP Portal to manage people's directory.
